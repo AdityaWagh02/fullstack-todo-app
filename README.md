@@ -83,8 +83,6 @@ npm run dev
 
 | Method | Endpoint              | Auth | Description          |
 |--------|-----------------------|------|----------------------|
-| POST   | /api/auth/register    | ❌   | Register new user    |
-| POST   | /api/auth/login       | ❌   | Login, get JWT token |
 | GET    | /api/todos            | ✅   | Get all todos        |
 | POST   | /api/todos            | ✅   | Create todo          |
 | PUT    | /api/todos/{id}       | ✅   | Update todo          |
